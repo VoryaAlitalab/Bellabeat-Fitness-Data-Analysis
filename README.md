@@ -69,6 +69,14 @@ At first we check the Activity_Date that is entered in the right format "mm/dd/y
 
 <img width="1430" height="600" alt="Dateformat" src="https://github.com/user-attachments/assets/169c7f0e-bf0c-40c7-b19e-63b3b8d3cd35" />
 
+If there is wrong date format as the value entered in cell B2  the formula returned #VALUE! error. After that we can sort the check activity date column by largest to smallest values and find the wrong format values.
+
+I created new column named Total Activity Distance and summarize the four columns VeryActiveDistance, ModeratelyActiveDistance,LightActiveDistance,SedentaryActiveDistance.
+
+I create new column named Total Activity Minutes and summarize the four coloumns VeryActiveMinutes, ModeratelyActiveMinutes,LightActiveMinutes,SedentaryActiveMinutes.
+
+Also I created new column named Activity in hour by dividing total activity in minutes by 60.
+
 
 
 
