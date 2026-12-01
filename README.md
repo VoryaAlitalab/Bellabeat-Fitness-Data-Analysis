@@ -44,3 +44,13 @@ Data cleaning :
  
  Screenshot from data set 
 <img width="1334" height="600" alt="Dataset_screen" src="https://github.com/user-attachments/assets/c13f86f3-63f9-4fec-a174-46dbbdca65b2" />
+
+**2-Checking null and missing values**
+
+For checking null or missing values I used **COUNTBLANK()** formula:
+
+As you can see in highlighted cells there is no null value in the dataset 
+
+<img width="1427" height="660" alt="Nullvalues_screen" src="https://github.com/user-attachments/assets/6ecd0854-af61-4185-8b5d-d1ea73c36deb" />
+
+
