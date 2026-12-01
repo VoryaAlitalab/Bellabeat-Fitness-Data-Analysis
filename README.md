@@ -38,6 +38,8 @@ Before making any changes dataset is copied.
 
 ## 3-process
 
+Before making changes in the dataset we created a log file and write any changes in that through the process phase
+
 Data cleaning :
 
  **1-Familiarize with data**
@@ -60,6 +62,13 @@ It is claimed that there are 30 unique IDs in the dataset and we will check that
 <img width="1422" height="690" alt="IDs" src="https://github.com/user-attachments/assets/903f9f7d-a14f-4ec2-9e1b-0413671ec476" />
 
 There are 33 unique IDs, instead of 30 unique IDs as expected. Some users may have created additional IDs during the survey period.
+
+Now we will  perform some data manipulation/transformation.
+
+At first we check the Activity_Date that is entered in the right format "mm/dd/yyyy" by add new column named check activity date and using this formula : =DATEVALUE(TEXT(B2,"mm/dd/yyyy"))
+
+<img width="1430" height="600" alt="Dateformat" src="https://github.com/user-attachments/assets/169c7f0e-bf0c-40c7-b19e-63b3b8d3cd35" />
+
 
 
 
