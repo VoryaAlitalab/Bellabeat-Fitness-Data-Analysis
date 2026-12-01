@@ -43,3 +43,4 @@ Data cleaning :
  **1-Familiarize with data**
  
  Screenshot from data set 
+<img width="1334" height="600" alt="Dataset_screen" src="https://github.com/user-attachments/assets/c13f86f3-63f9-4fec-a174-46dbbdca65b2" />
