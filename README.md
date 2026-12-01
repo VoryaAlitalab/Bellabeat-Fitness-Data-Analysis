@@ -53,4 +53,13 @@ As you can see in highlighted cells there is no null value in the dataset
 
 <img width="1427" height="660" alt="Nullvalues_screen" src="https://github.com/user-attachments/assets/6ecd0854-af61-4185-8b5d-d1ea73c36deb" />
 
+**3-Check the amount of users**
+
+It is claimed that there are 30 unique IDs in the dataset and we will check that it is true or not by using this formula: =SUMPRODUCT(1/COUNTIF(A2:A941,A2:A941)) on the range of IDs column
+
+<img width="1422" height="690" alt="IDs" src="https://github.com/user-attachments/assets/903f9f7d-a14f-4ec2-9e1b-0413671ec476" />
+
+There are 33 unique IDs, instead of 30 unique IDs as expected. Some users may have created additional IDs during the survey period.
+
+
 
