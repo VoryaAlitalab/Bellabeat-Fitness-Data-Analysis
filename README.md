@@ -32,4 +32,14 @@ A good data source is  **ROCCC** which stands for Reliable, Original, Comprehens
 
 **Cited** — _LOW_ — Data collected from third party, hence unknown
 
-Data selection: dailyActivity_merged.csv is selected and copied for analysis.
+Data selection: dailyActivity_merged.csv is selected  for analysis.
+Before making any changes dataset is copied.
+
+
+## 3-process
+
+Data cleaning :
+
+ **1-Familiarize with data**
+ 
+ Screenshot from data set 
