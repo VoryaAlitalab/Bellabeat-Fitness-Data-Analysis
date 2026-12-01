@@ -77,6 +77,13 @@ I create new column named Total Activity Minutes and summarize the four coloumns
 
 Also I created new column named Activity in hour by dividing total activity in minutes by 60.
 
+Lets create new column named day of the week and copy the Activity Date values in it and wright click on the column and select format cell, in the new window select custom and in the type section enter "dddd" .
+
+<img width="1060" height="706" alt="Day of the week" src="https://github.com/user-attachments/assets/7ac92ef3-fb03-46d4-a1ad-9e3a15dfb6c1" />
+
+Data cleaning and manipulation is completed. Data is now ready to be analyzed.
+
+
 
 
 
