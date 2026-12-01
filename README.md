@@ -63,6 +63,8 @@ It is claimed that there are 30 unique IDs in the dataset and we will check that
 
 There are 33 unique IDs, instead of 30 unique IDs as expected. Some users may have created additional IDs during the survey period.
 
+**4-Data manipulation**
+
 Now we will  perform some data manipulation/transformation.
 
 At first we check the Activity_Date that is entered in the right format "mm/dd/yyyy" by add new column named check activity date and using this formula : =DATEVALUE(TEXT(B2,"mm/dd/yyyy"))
