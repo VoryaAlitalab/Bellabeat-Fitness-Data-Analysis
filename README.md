@@ -128,7 +128,16 @@ The scatter plot, shows that:
 
 2.We observed that intensity of calories burned increases when users are at the range of > 0 to 15,000 steps with calories burn rate cooling down from 15,000 steps onward.
 
+<img width="861" height="457" alt="Plot_Activity(pie)" src="https://github.com/user-attachments/assets/3cc4014d-0b36-4e0c-8c5c-e42a8e217111" />
 
+
+Percentage of Activity in Minutes:
+
+From the pie chart,
+
+1.Sedentary minutes takes the biggest slice at 81.3%. This indicates that users are using the FitBit app to log daily activities such as daily commute, inactive movements.
+
+3.App is rarely being used to track fitness activities as per the minor percentage of fairly active activity (1%) and very active activity (2%). This is highly discouraging as FitBit app was developed to encourage fitness.
 
 
 
