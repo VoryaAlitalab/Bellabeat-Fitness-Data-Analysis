@@ -87,7 +87,7 @@ Data cleaning and manipulation is completed. Data is now ready to be analyzed.
 
 
 
-## Step4: Analyze: 
+## 4-Analyze
 
 In this section we will do some analysis like average,max,min and using pivot table.
 
@@ -105,8 +105,15 @@ In this section we will do some analysis like average,max,min and using pivot ta
 
 5. On average, users logged 5.4km which is not adequate. As recommended, an adult has to aim at least 6-8km per day to benefit from general health, weight loss and fitness improvement. Source: health.com
 6. In average People spent more time, more distance and burnt more calories on Saturdays.
+   
+## 5-Share
+
+<img width="821" height="480" alt="Plot_Calories" src="https://github.com/user-attachments/assets/3c6e6782-58a6-4106-a1d7-aa53dbbd0a1a" />
 
 
+<img width="771" height="533" alt="Plot_Distance" src="https://github.com/user-attachments/assets/1c3bf591-48c8-4f10-a416-d407fe86d89e" />
+
+In two above charts we can see that the Saturdays and Tuesdays are the maximum days that users walk the path and also the maximum calories burnt in that days. Therefore It may be correlation between the distance and burnt calories.
 
 
 
