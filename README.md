@@ -118,6 +118,17 @@ In this section we will do some analysis like average,max,min and using pivot ta
 
 In two above charts we can see that the Saturdays and Tuesdays are the maximum days that users walk the path and also the maximum calories burnt in that days. Therefore It may be correlation between the distance and burnt calories.
 
+<img width="765" height="467" alt="Plot_Mixed" src="https://github.com/user-attachments/assets/5e9809c7-3228-428e-bc6e-b0c211afa073" />
+
+Calories burned for every step taken:
+
+The scatter plot, shows that:
+
+1.It is a positive correlation between the distance and amount of burnt calories.
+
+2.We observed that intensity of calories burned increases when users are at the range of > 0 to 15,000 steps with calories burn rate cooling down from 15,000 steps onward.
+
+
 
 
 
