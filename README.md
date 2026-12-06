@@ -108,12 +108,17 @@ In this section we will do some analysis like average,max,min and using pivot ta
    
 ## 5-Share
 
-<img width="821" height="480" alt="Plot_Calories" src="https://github.com/user-attachments/assets/3c6e6782-58a6-4106-a1d7-aa53dbbd0a1a" />
+<img width="775" height="534" alt="Plot_Distance" src="https://github.com/user-attachments/assets/41f0ba2e-62da-4829-9d80-520d1c286683" />
 
 
-<img width="771" height="533" alt="Plot_Distance" src="https://github.com/user-attachments/assets/1c3bf591-48c8-4f10-a416-d407fe86d89e" />
+
+
+<img width="935" height="548" alt="Plot_Calories" src="https://github.com/user-attachments/assets/bd0803de-d63b-401d-bcd3-0d65aee213a2" />
+
 
 In two above charts we can see that the Saturdays and Tuesdays are the maximum days that users walk the path and also the maximum calories burnt in that days. Therefore It may be correlation between the distance and burnt calories.
+
+
 
 
 
