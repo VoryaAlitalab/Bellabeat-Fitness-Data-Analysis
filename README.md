@@ -87,5 +87,23 @@ Data cleaning and manipulation is completed. Data is now ready to be analyzed.
 
 
 
+## Step4: Analyze: 
+
+In this section we will do some analysis like average,max,min and using pivot table.
+
+<img width="1261" height="233" alt="Pivot1" src="https://github.com/user-attachments/assets/a7f87e39-87cf-4ce5-adf8-8163ca2b73b2" />
+
+1.The total activity logged in the app is 1145628 minutes or 190938 hour. The majority logging is sedentary users with 931738 minutes or 15529 hour and making 81% total minutes after that is light active users with 16%, fairly active users 1% and **very active users just 2%.** 
+
+2.Sedentary users are the majority logging on average 991 minutes or 20 hours making up 81% of total average minutes.
+
+3.Noting that average calories burned is 2,303 calories equivalent to 0.6 pound. Could not be interpreted into detail as calories burned depend on several factors such as the age, weight, daily tasks, exercise, hormones and daily calorie intake. Source: Health Line article
+
+4.People spent more time, more steps and burnt more calories on Tuesday.
+
+
+
+
+
 
 
