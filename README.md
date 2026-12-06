@@ -95,6 +95,14 @@ In this section we will do some analysis like average,max,min and using pivot ta
 
 1.The total activity logged in the app is 1145628 minutes or 190938 hour. The majority logging is sedentary users with 931738 minutes or 15529 hour and making 81% total minutes after that is light active users with 16%, fairly active users 1% and **very active users just 2%.** 
 
+<img width="1228" height="204" alt="Pivot2" src="https://github.com/user-attachments/assets/a280d213-1e8f-4e2c-9e80-60d63dbf29a9" />
+
+2. The total activity distance logged in the app is 5088 km . The majority logging is light activity users with 3140 km and making 62% total distance, after that is very active users with 28% and moderate activity users is 10%. **It shows that the very active users with 2% of total duration made the 28% of the total distance.**
+
+
+
+
+
 2.Sedentary users are the majority logging on average 991 minutes or 20 hours making up 81% of total average minutes.
 
 3.Noting that average calories burned is 2,303 calories equivalent to 0.6 pound. Could not be interpreted into detail as calories burned depend on several factors such as the age, weight, daily tasks, exercise, hormones and daily calorie intake. Source: Health Line article
