@@ -135,7 +135,7 @@ Percentage of Activity in Minutes:
 
 From the pie chart,
 
-1.Sedentary minutes takes the biggest slice at 81.3%. This indicates that users are using the FitBit app to log daily activities such as daily commute, inactive movements.
+1.Sedentary minutes takes the biggest slice at 81%. This indicates that users are using the FitBit app to log daily activities such as daily commute, inactive movements.
 
 3.App is rarely being used to track fitness activities as per the minor percentage of fairly active activity (1%) and very active activity (2%). This is highly discouraging as FitBit app was developed to encourage fitness.
 
