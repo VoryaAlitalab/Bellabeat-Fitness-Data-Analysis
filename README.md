@@ -1,5 +1,5 @@
 # Bellabeat-Fitness-Data-Analysis
-Bellabeat Fitness Data Analysis 
+ 
 
 The case study follows the six-step data analysis process introduced in the Google Data Analytics Certificate: Ask, Prepare, Process, Analyze, Share, and Act.
 
@@ -150,7 +150,7 @@ Saturdays have the highest and Sundays have the lowest average of tracked activi
 - On Sundays, Bellabeat app can prompt notifications to encourage users to exercise with some internal app gifts.
 
   
-- Healthy  campaign encourages users to have short active exercises during the week specially on Sundays  where we see the lowest distance and most sedentary minutes.
+- Healthy  campaign can encourage users to have short active exercises during the week specially on Sundays  where we see the lowest distance and most sedentary minutes.
 
 
 
