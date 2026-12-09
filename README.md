@@ -43,52 +43,82 @@ ROCCC is a framework used to evaluate data quality based on five criteria: Relia
 
 ## 3-process
 
-Before making changes in the dataset we created a log file and record all changes in it through the process phase
+Before making any changes to the dataset, I created a log file to document all modifications and transformations performed throughout the data-processing stage.
 
-Data cleaning :
+#### Data cleaning :
 
- **1-Familiarize with data**
- 
- Screenshot from data set 
+ **1-Familiarising with data**
+
+ The first step was to become familiar with the dataset by examining its structure, columns, and records.
+
+Screenshot of the original dataset:
+
 <img width="1334" height="600" alt="Dataset_screen" src="https://github.com/user-attachments/assets/c13f86f3-63f9-4fec-a174-46dbbdca65b2" />
 
-**2-Checking null and missing values**
+**2-Checking for null and missing values**
 
 For checking null or missing values I used **COUNTBLANK()** formula:
 
-As you can see in highlighted cells there are no null values in the dataset 
+As shown in the highlighted cells, no blank values were identified in the selected dataset.
+
 
 <img width="1427" height="660" alt="Nullvalues_screen" src="https://github.com/user-attachments/assets/6ecd0854-af61-4185-8b5d-d1ea73c36deb" />
 
-**3-Check the amount of users**
+**3-Checking the number of unique users**
 
-It is claimed that there are 30 unique IDs in the dataset and we will check that it is true or not by using this formula: =SUMPRODUCT(1/COUNTIF(A2:A941,A2:A941)) on the range of IDs column
+The dataset documentation indicates that information was collected from 30 eligible Fitbit users. To verify the number of unique IDs in the dataset, I used the following formula:
+
+=SUMPRODUCT(1/COUNTIF(A2:A941,A2:A941))
+
+The formula was applied to the user ID column.
 
 <img width="1422" height="690" alt="IDs" src="https://github.com/user-attachments/assets/903f9f7d-a14f-4ec2-9e1b-0413671ec476" />
 
-There are 33 unique IDs, instead of 30 unique IDs as expected. Some users may have created additional IDs during the survey period.
+The result showed 33 unique IDs rather than the expected 30. This discrepancy suggests that the dataset contains more unique identifiers than the reported number of participants. However, the available information does not establish why this difference exists.
 
 **4-Data manipulation**
 
-Now we will  perform some data manipulation/transformation.
+The next step involved performing data manipulation and transformation to prepare the dataset for analysis.
 
-At first we check the Activity_Date that is entered in the right format "mm/dd/yyyy" by add new column named check activity date and using this formula : =DATEVALUE(TEXT(B2,"mm/dd/yyyy"))
+First, I checked whether the Activity_Date values were stored in the correct date format (mm/dd/yyyy). To validate the dates, I created a new column named Check Activity Date and applied the following formula:
+
+=DATEVALUE(TEXT(B2,"mm/dd/yyyy"))
+
 
 <img width="1430" height="600" alt="Dateformat" src="https://github.com/user-attachments/assets/169c7f0e-bf0c-40c7-b19e-63b3b8d3cd35" />
 
-If there is wrong date format as the value entered in cell B2  the formula returned #VALUE! error. After that we can sort the check activity date column by largest to smallest values and find the wrong format values.
+If a date value in cell B2 could not be interpreted in the specified format, the formula returned a #VALUE! error. I then sorted the validation column from largest to smallest to identify potential date-format inconsistencies.
 
-I created new column named Total Activity Distance and summarize the four columns VeryActiveDistance, ModeratelyActiveDistance,LightActiveDistance,SedentaryActiveDistance.
+Next, I created a new column named Total Activity Distance by summing the following four columns:
 
-I created a new column named Total Activity Minutes and summarize the four coloumns VeryActiveMinutes, ModeratelyActiveMinutes,LightActiveMinutes,SedentaryActiveMinutes.
+VeryActiveDistance
 
-Also I created new column named Activity in hour by dividing total activity in minutes by 60.
+ModeratelyActiveDistance
 
-Let's create a new column named day of the week and copy the Activity Date values in it and wright click on the column and select format cell, in the new window select custom and in the type section enter "dddd" .
+LightActiveDistance
+
+SedentaryActiveDistance
+
+I also created a new column named Total Activity Minutes by summing:
+
+VeryActiveMinutes
+
+FairlyActiveMinutes
+
+LightlyActiveMinutes
+
+SedentaryMinutes
+
+Additionally, I created a column named Activity in Hours by dividing the total activity minutes by 60.
+
+Finally, I created a new column named Day of the Week using the values from the Activity_Date column. In Excel, I selected Format Cells, chose Custom, and entered dddd in the Type field to display the full names of the days of the week.
+
+
 
 <img width="1060" height="706" alt="Day of the week" src="https://github.com/user-attachments/assets/7ac92ef3-fb03-46d4-a1ad-9e3a15dfb6c1" />
 
-Data cleaning and manipulation is completed. Data is now ready to be analyzed.
+
+The data-cleaning and transformation steps were then completed, and the dataset was prepared for further analysis.
 
 
 
