@@ -243,7 +243,7 @@ Given the high proportion of recorded sedentary minutes, Bellabeat could introdu
 
 Introducing achievement badges, progress tracking, weekly challenges, and rewards could encourage users to interact more frequently with the app and develop consistent physical activity habits.
 
-**Conclusion:**
+## *Conclusion:*
 
 The analysis highlights an opportunity for Bellabeat to strengthen its position in the smart wellness market by using data-driven insights to improve user engagement. By introducing personalised notifications, interactive wellness campaigns, and motivational features, Bellabeat could encourage users to become more physically active and develop healthier daily routines.
 
