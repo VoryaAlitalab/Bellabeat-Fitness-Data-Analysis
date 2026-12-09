@@ -126,7 +126,8 @@ The data-cleaning and transformation steps were then completed, and the dataset 
 
 In this section, descriptive statistical methods, including averages, maximum and minimum values, and Pivot Tables, were used to examine user activity patterns and identify trends in the Fitbit dataset.
 
-<img width="1261" height="233" alt="Pivot1" src="https://github.com/user-attachments/assets/a7f87e39-87cf-4ce5-adf8-8163ca2b73b2" />
+<img width="1173" height="264" alt="Pivot1" src="https://github.com/user-attachments/assets/041d0c3d-6902-4a27-8334-4ef62e77cfd3" />
+
 
 
 **1. Analysis of Activity Minutes:**
