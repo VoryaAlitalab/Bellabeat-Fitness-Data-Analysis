@@ -122,24 +122,50 @@ The data-cleaning and transformation steps were then completed, and the dataset 
 
 
 
-## 4-Analyze
+## 4-Analyse
 
-In this section we will do some analysis like average,max,min and using pivot table.
+In this section, descriptive statistical methods, including averages, maximum and minimum values, and Pivot Tables, were used to examine user activity patterns and identify trends in the Fitbit dataset.
 
 <img width="1261" height="233" alt="Pivot1" src="https://github.com/user-attachments/assets/a7f87e39-87cf-4ce5-adf8-8163ca2b73b2" />
 
-1.The total activity logged in the app is 1145628 minutes or 190938 hour. The majority logging is sedentary users with 931738 minutes or 15529 hour and making 81% total minutes after that is light active users with 16%, fairly active users 1% and **very active users just 2%.** 
+
+**1. Analysis of Activity Minutes:**
+
+The total recorded activity time was 1,145,628 minutes (approximately 19,094 hours).
+
+Sedentary activity accounted for the largest proportion, with 931,738 minutes (approximately 81% of the total recorded minutes). Lightly active activity accounted for approximately 16%, while fairly active and very active activities represented approximately 1% and 2%, respectively.
+
+These findings indicate that most of the recorded activity time was associated with sedentary behavior, with relatively limited time spent in higher-intensity activities.
+
 
 <img width="1228" height="204" alt="Pivot2" src="https://github.com/user-attachments/assets/a280d213-1e8f-4e2c-9e80-60d63dbf29a9" />
 
-2. The total activity distance logged in the app is 5088 km . The majority logging is light activity users with 3140 km and making 62% total distance, after that is very active users with 28% and moderate activity users is 10%. **It shows that the very active users with 2% of total duration of activity made the 28% of the total distance.**
+**2. Analysis of Activity Distance:**
 
-3.The average calories burned is 2,303 calories equivalent to 0.6 pound. Could not be interpreted into detail as calories burned depend on several factors such as the age, weight, daily tasks, exercise, hormones and daily calorie intake. Source: Health Line article
+The total recorded activity distance was approximately 5,088 km.
 
-4.People spent more time, more steps and burnt more calories on Tuesday.
+Light activity accounted for the largest proportion, with 3,140 km (approximately 62% of the total distance). Very active activity represented approximately 28%, while moderately active activity accounted for approximately 10%.
 
-5. On average, users logged 5.4km which is not adequate. As recommended, an adult has to aim at least 6-8km per day to benefit from general health, weight loss and fitness improvement. Source: health.com
-6. On average, People spent more time, more distance and burnt more calories on Saturdays.
+Interestingly, although very active minutes represented only 2% of the total recorded activity time, very active activity accounted for 28% of the total recorded distance. This suggests that higher-intensity activity contributed disproportionately to the overall distance covered.
+
+**3. Analysis of Calories Burned:**
+
+The average daily calorie expenditure was approximately 2,303 calories per user record.
+
+However, this figure should be interpreted cautiously because calorie expenditure varies according to several factors, including age, body composition, physical activity levels, and individual metabolic characteristics. The available dataset does not provide sufficient information to determine the specific factors influencing calorie expenditure for each participant.
+
+
+
+**4. Analysis of Average Daily Distance:**
+
+On average, users recorded approximately 5.4 km of activity distance per day. This finding provides an overview of the distance recorded by participants and can be used to examine their daily activity patterns.
+
+
+**5. Comparison of Daily Activity Patterns:**
+
+The analysis also indicates that Saturdays had the highest average recorded activity levels, including distance and calories burned.
+
+Comparing activity patterns across different days of the week helps identify variations in users' behaviour and provides insights into their fitness tracking habits.
    
 ## 5-Share
 
