@@ -139,7 +139,7 @@ From the pie chart,
 
 2.The app appears to be underutilized for tracking fitness activities, as reflected in the very low percentages of users engaging in fairly active (1%) and very active (2%) activities. This is concerning, particularly given that Fitbit was designed to encourage and promote physical activity and healthier lifestyles.
 
-##6-Act
+## 6-Act
 
 The majority of users (81.3%) use the Fitbit app to monitor sedentary behaviour rather than actively tracking their health habits. This suggests that the app is primarily being used to monitor inactivity, with limited engagement in broader health and fitness tracking.
 
