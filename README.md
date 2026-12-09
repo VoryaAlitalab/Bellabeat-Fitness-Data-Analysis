@@ -1,7 +1,7 @@
 # Bellabeat-Fitness-Data-Analysis
  
 
-The case study follows the six-step data analysis process introduced in the Google Data Analytics Certificate: Ask, Prepare, Process, Analyze, Share, and Act.
+The case study follows the six-step data analysis process : Ask, Prepare, Process, Analyze, Share, and Act.
 
 ## Scenario:
 
