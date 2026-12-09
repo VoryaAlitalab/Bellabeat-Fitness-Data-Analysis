@@ -135,9 +135,22 @@ Percentage of Activity in Minutes:
 
 From the pie chart,
 
-1.Sedentary minutes takes the biggest slice at 81%. This indicates that users are using the FitBit app to log daily activities such as daily commute, inactive movements.
+1.Sedentary minutes takes the biggest slice at 81%. This indicates that users are using the FitBit app to log daily activities such as daily commute and inactive movements.
 
-3.App is rarely being used to track fitness activities as per the minor percentage of fairly active activity (1%) and very active activity (2%). This is highly discouraging as FitBit app was developed to encourage fitness.
+2.The app appears to be underutilized for tracking fitness activities, as reflected in the very low percentages of users engaging in fairly active (1%) and very active (2%) activities. This is concerning, particularly given that Fitbit was designed to encourage and promote physical activity and healthier lifestyles.
+
+##6-Act
+
+The majority of users (81.3%) use the Fitbit app to monitor sedentary behaviour rather than actively tracking their health habits. This suggests that the app is primarily being used to monitor inactivity, with limited engagement in broader health and fitness tracking.
+
+Saturdays have the highest and Sundays have the lowest average of tracked activity maybe the users tend to stay at home and take rest on Sundays.
+
+**Using the findings to influence Bellabeat marketing strategy:**
+
+- On Sundays, Bellabeat app can prompt notifications to encourage users to exercise with some internal app gifts.
+
+  
+- Healthy  campaign encourages users to have short active exercises during the week specially on Sundays  where we see the lowest distance and most sedentary minutes.
 
 
 
