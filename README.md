@@ -217,16 +217,38 @@ These findings highlight an opportunity for Bellabeat to encourage greater engag
 
 ## 6-Act
 
-The majority of users (81.3%) use the Fitbit app to monitor sedentary behaviour rather than actively tracking their health habits. This suggests that the app is primarily being used to monitor inactivity, with limited engagement in broader health and fitness tracking.
+**Key Findings**
 
-Saturdays have the highest and Sundays have the lowest average of tracked activity maybe the users tend to stay at home and take rest on Sundays.
+The analysis indicates that the majority of recorded activity time (81.3%) is associated with sedentary behaviour. This suggests that users primarily use their Fitbit devices to monitor daily activity patterns, with relatively limited engagement in higher-intensity physical activities.
 
-**Using the findings to influence Bellabeat marketing strategy:**
+The analysis also reveals variations in recorded activity levels throughout the week. Saturdays have the highest average activity levels, while Sundays have the lowest. This pattern may suggest that users engage in different activity routines depending on the day of the week. However, further investigation would be needed to understand the reasons behind these differences.
 
-- On Sundays, Bellabeat app can prompt notifications to encourage users to exercise with some internal app gifts.
+**Recommendations for Bellabeat's Marketing Strategy:**
 
-  
-- Healthy  campaign can encourage users to have short active exercises during the week specially on Sundays  where we see the lowest distance and most sedentary minutes.
+Based on the findings, the following recommendations could help Bellabeat improve user engagement and encourage healthier activity habits:
+
+**1. Introduce Personalised Sunday Notifications**
+
+Since Sunday records the lowest average activity levels, the Bellabeat app could introduce personalised notifications encouraging users to incorporate light physical activities into their daily routines. Rewards, achievement badges, or in-app incentives could also be introduced to motivate participation.
+
+**2. Develop Weekly Physical Activity Campaigns**
+
+Bellabeat could introduce weekly wellness campaigns encouraging users to take short activity breaks throughout the day, particularly during periods of prolonged sedentary behaviour. These campaigns could include walking challenges, daily movement goals, and personalised activity reminders.
+
+**3. Encourage Consistent Daily Movement**
+
+Given the high proportion of recorded sedentary minutes, Bellabeat could introduce features that remind users to take regular movement breaks and gradually increase their daily activity levels. Personalised progress reports could help users monitor their achievements and maintain motivation.
+
+**4. Strengthen User Engagement Through Gamification**
+
+Introducing achievement badges, progress tracking, weekly challenges, and rewards could encourage users to interact more frequently with the app and develop consistent physical activity habits.
+
+**Conclusion:**
+
+The analysis highlights an opportunity for Bellabeat to strengthen its position in the smart wellness market by using data-driven insights to improve user engagement. By introducing personalised notifications, interactive wellness campaigns, and motivational features, Bellabeat could encourage users to become more physically active and develop healthier daily routines.
+
+These recommendations demonstrate how fitness tracker data can be translated into practical marketing strategies and opportunities for product development.
+
 
 
 
