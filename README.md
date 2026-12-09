@@ -7,7 +7,7 @@ The case study follows the six-step data analysis process : Ask, Prepare, Proces
 
 Founded in 2013, Bellabeat has experienced rapid growth, establishing itself as a technology-driven wellness company focused on women's health. The company offers five main products: the Bellabeat app, Leaf, Time, Spring, and Bellabeat Membership.
 
-Although Bellabeat is currently a successful small company, it has significant potential to expand its presence in the global smart device market. we have been tasked with analyzing smart device usage data to better understand how consumers interact with and use their devices. The insights gained from this analysis will help inform the company's marketing strategy and identify opportunities for future growth.
+Although Bellabeat is currently a successful small company, it has significant potential to expand its presence in the global smart device market. We have been tasked with analyzing smart device usage data to better understand how consumers interact with and use their devices. The insights gained from this analysis will help inform the company's marketing strategy and identify opportunities for future growth.
 ## 1-Ask
 Business Task:
 
@@ -19,7 +19,7 @@ Primary stakeholders: Urška Sršen and Sando Mur, members of Bellabeat's execut
 
 Secondary stakeholders: Bellabeat's marketing analytics team.
 ## 2-Prepare
-FitBit Fitness Tracker Data [https://www.kaggle.com/datasets/arashnic/fitbit] : This Kaggle data set contains personal fitness tracker data from thirty fitbit users. Thirty eligible Fitbit users consented to the submission of personal tracker data, including minute-level output for physical activity, heart rate, and sleep monitoring. It includes information about daily activity, steps, and heart rate that can be used to explore users’ habits.
+FitBit Fitness Tracker Data [https://www.kaggle.com/datasets/arashnic/fitbit] : This Kaggle data set contains personal fitness tracker data from thirty Fitbit users. Thirty eligible Fitbit users consented to the submission of personal tracker data, including minute-level output for physical activity, heart rate, and sleep monitoring. It includes information about daily activity, steps, and heart rate that can be used to explore users’ habits.
 A good data source is  **ROCCC** which stands for Reliable, Original, Comprehensive, Current, and Cited.
 
  **Reliable** — _LOW_ — Not reliable as it only has 30 respondents
@@ -38,7 +38,7 @@ Before making any changes dataset is copied.
 
 ## 3-process
 
-Before making changes in the dataset we created a log file and write any changes in that through the process phase
+Before making changes in the dataset we created a log file and record all changes in it through the process phase
 
 Data cleaning :
 
@@ -51,7 +51,7 @@ Data cleaning :
 
 For checking null or missing values I used **COUNTBLANK()** formula:
 
-As you can see in highlighted cells there is no null value in the dataset 
+As you can see in highlighted cells there are no null values in the dataset 
 
 <img width="1427" height="660" alt="Nullvalues_screen" src="https://github.com/user-attachments/assets/6ecd0854-af61-4185-8b5d-d1ea73c36deb" />
 
@@ -75,11 +75,11 @@ If there is wrong date format as the value entered in cell B2  the formula retur
 
 I created new column named Total Activity Distance and summarize the four columns VeryActiveDistance, ModeratelyActiveDistance,LightActiveDistance,SedentaryActiveDistance.
 
-I create new column named Total Activity Minutes and summarize the four coloumns VeryActiveMinutes, ModeratelyActiveMinutes,LightActiveMinutes,SedentaryActiveMinutes.
+I created a new column named Total Activity Minutes and summarize the four coloumns VeryActiveMinutes, ModeratelyActiveMinutes,LightActiveMinutes,SedentaryActiveMinutes.
 
 Also I created new column named Activity in hour by dividing total activity in minutes by 60.
 
-Lets create new column named day of the week and copy the Activity Date values in it and wright click on the column and select format cell, in the new window select custom and in the type section enter "dddd" .
+Let's create a new column named day of the week and copy the Activity Date values in it and wright click on the column and select format cell, in the new window select custom and in the type section enter "dddd" .
 
 <img width="1060" height="706" alt="Day of the week" src="https://github.com/user-attachments/assets/7ac92ef3-fb03-46d4-a1ad-9e3a15dfb6c1" />
 
@@ -104,7 +104,7 @@ In this section we will do some analysis like average,max,min and using pivot ta
 4.People spent more time, more steps and burnt more calories on Tuesday.
 
 5. On average, users logged 5.4km which is not adequate. As recommended, an adult has to aim at least 6-8km per day to benefit from general health, weight loss and fitness improvement. Source: health.com
-6. In average People spent more time, more distance and burnt more calories on Saturdays.
+6. On average, People spent more time, more distance and burnt more calories on Saturdays.
    
 ## 5-Share
 
@@ -116,7 +116,7 @@ In this section we will do some analysis like average,max,min and using pivot ta
 <img width="935" height="548" alt="Plot_Calories" src="https://github.com/user-attachments/assets/bd0803de-d63b-401d-bcd3-0d65aee213a2" />
 
 
-In two above charts we can see that the Saturdays and Tuesdays are the maximum days that users walk the path and also the maximum calories burnt in that days. Therefore It may be correlation between the distance and burnt calories.
+In two above charts we can see that the Saturdays and Tuesdays are the maximum days that users walk the path and also the maximum calories bured in that days. Therefore It may be correlation between the distance and burnt calories.
 
 <img width="765" height="467" alt="Plot_Mixed" src="https://github.com/user-attachments/assets/5e9809c7-3228-428e-bc6e-b0c211afa073" />
 
@@ -124,7 +124,7 @@ Calories burned for every step taken:
 
 The scatter plot, shows that:
 
-1.It is a positive correlation between the distance and amount of burnt calories.
+1.There is a positive correlation between the distance and amount of burnt calories.
 
 2.We observed that intensity of calories burned increases when users are at the range of > 0 to 15,000 steps with calories burn rate cooling down from 15,000 steps onward.
 
