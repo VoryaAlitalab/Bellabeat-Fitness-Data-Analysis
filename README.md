@@ -1,13 +1,13 @@
 # Bellabeat-Fitness-Data-Analysis
  
 
-The case study follows the six-step data analysis process : Ask, Prepare, Process, Analyze, Share, and Act.
+The case study follows the six-step data analysis process : Ask, Prepare, Process, Analyse, Share, and Act.
 
 ## Scenario:
 
 Founded in 2013, Bellabeat has experienced rapid growth, establishing itself as a technology-driven wellness company focused on women's health. The company offers five main products: the Bellabeat app, Leaf, Time, Spring, and Bellabeat Membership.
 
-Although Bellabeat is currently a successful small company, it has significant potential to expand its presence in the global smart device market. We have been tasked with analyzing smart device usage data to better understand how consumers interact with and use their devices. The insights gained from this analysis will help inform the company's marketing strategy and identify opportunities for future growth.
+Although Bellabeat is currently a successful small company, it has significant potential to expand its presence in the global smart device market. We have been tasked with analysing smart device usage data to better understand how consumers interact with and use their devices. The insights gained from this analysis will help inform the company's marketing strategy and identify opportunities for future growth.
 ## 1-Ask
 Business Task:
 
@@ -19,21 +19,26 @@ Primary stakeholders: Urška Sršen and Sando Mur, members of Bellabeat's execut
 
 Secondary stakeholders: Bellabeat's marketing analytics team.
 ## 2-Prepare
-FitBit Fitness Tracker Data [https://www.kaggle.com/datasets/arashnic/fitbit] : This Kaggle data set contains personal fitness tracker data from thirty Fitbit users. Thirty eligible Fitbit users consented to the submission of personal tracker data, including minute-level output for physical activity, heart rate, and sleep monitoring. It includes information about daily activity, steps, and heart rate that can be used to explore users’ habits.
-A good data source is  **ROCCC** which stands for Reliable, Original, Comprehensive, Current, and Cited.
 
- **Reliable** — _LOW_ — Not reliable as it only has 30 respondents
+**Data Source: Fitbit Fitness Tracker Data**
 
-**Original** — _LOW_ — Third party provider (Amazon Mechanical Turk)
+The dataset, available on Kaggle, contains personal fitness tracker data from 30 eligible Fitbit users who consented to share their personal tracking information. The dataset includes minute-level records of physical activity, heart rate, and sleep patterns, as well as information about daily activity levels and step counts. These data can be used to explore users' activity patterns and health-related behaviours.
 
-**Comprehensive** — _MED_ — Data minute-level output for physical activity, heart rate, and sleep monitoring. While the data tracks many factors in the user activity and sleep, but the sample size is small and most data is recorded during certain days of the week.
+**Data Source Evaluation (ROCCC)**
 
-**Current** — _LOW_ — Data is 6 years old and may not be relevant
+ROCCC is a framework used to evaluate data quality based on five criteria: Reliable, Original, Comprehensive, Current, and Cited.
 
-**Cited** — _LOW_ — Data collected from third party, hence unknown
+ **Reliable** — _LOW_ — The dataset has a relatively small sample of 30 eligible participants, which limits its representation and the generalizability of the findings.
 
-Data selection: dailyActivity_merged.csv is selected  for analysis.
-Before making any changes dataset is copied.
+**Original** — _LOW_ — The data were collected through a third-party platform, Amazon Mechanical Turk, rather than directly by the company conducting this analysis.
+
+**Comprehensive** — _MED_ —The dataset contains several variables related to physical activity, heart rate, and sleep monitoring. However, the small sample size and limited observation period may restrict the scope of the analysis.
+
+**Current** — _LOW_ —The dataset is relatively old, as it was collected in 2016. Therefore, it may not fully reflect current fitness tracking behaviors and technology usage patterns.
+
+**Cited** — _LOW_ — Although the dataset is available on Kaggle, the original data collection process and source documentation have limitations, making it difficult to independently verify all aspects of the data.
+
+**Data selection:** The dailyActivity_merged.csv file was selected for this analysis. Before making any modifications, a copy of the original dataset was created to preserve the raw data and ensure that the original information remained unchanged.
 
 
 ## 3-process
