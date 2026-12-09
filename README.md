@@ -169,7 +169,9 @@ Comparing activity patterns across different days of the week helps identify var
    
 ## 5-Share
 
-<img width="775" height="534" alt="Plot_Distance" src="https://github.com/user-attachments/assets/41f0ba2e-62da-4829-9d80-520d1c286683" />
+<img width="775" height="534" alt="Plot_Distance" src="https://github.com/user-attachments/assets/41f0ba2e-62da-4829-9d80-520d1c286683" />    
+
+
 
 
 
@@ -177,28 +179,41 @@ Comparing activity patterns across different days of the week helps identify var
 <img width="935" height="548" alt="Plot_Calories" src="https://github.com/user-attachments/assets/bd0803de-d63b-401d-bcd3-0d65aee213a2" />
 
 
-In two above charts we can see that the Saturdays and Tuesdays are the maximum days that users walk the path and also the maximum calories bured in that days. Therefore It may be correlation between the distance and burnt calories.
+**Analysis of Activity Patterns and Calories Burned:**
+
+The charts above show that Tuesdays and Saturdays recorded relatively high levels of walking activity and calorie expenditure. These observations suggest a possible positive relationship between physical activity distance and calories burned.
+
+However, further statistical analysis would be required to determine the strength of this relationship.
 
 <img width="765" height="467" alt="Plot_Mixed" src="https://github.com/user-attachments/assets/5e9809c7-3228-428e-bc6e-b0c211afa073" />
 
-Calories burned for every step taken:
+**Calories Burned and Daily Steps:**
 
-The scatter plot, shows that:
+The scatter plot illustrates the relationship between the number of steps taken and calories burned.
 
-1.There is a positive correlation between the distance and amount of burnt calories.
+The following observations can be drawn from the chart:
 
-2.We observed that intensity of calories burned increases when users are at the range of > 0 to 15,000 steps with calories burn rate cooling down from 15,000 steps onward.
+1.There appears to be a positive correlation between the number of steps taken and calories burned, suggesting that users who take more steps generally tend to burn more calories.
+
+2.The plotted data suggest that calorie expenditure increases across much of the observed range of daily steps. However, the pattern appears to become less pronounced beyond approximately 15,000 steps. This observation would require further investigation before drawing a firm conclusion.
 
 <img width="861" height="457" alt="Plot_Activity(pie)" src="https://github.com/user-attachments/assets/3cc4014d-0b36-4e0c-8c5c-e42a8e217111" />
 
 
-Percentage of Activity in Minutes:
+**Percentage Distribution of Activity Minutes:**
 
-From the pie chart,
+The pie chart illustrates the distribution of recorded activity minutes across four activity categories.
 
-1.Sedentary minutes takes the biggest slice at 81%. This indicates that users are using the FitBit app to log daily activities such as daily commute and inactive movements.
+The main findings are:
 
-2.The app appears to be underutilized for tracking fitness activities, as reflected in the very low percentages of users engaging in fairly active (1%) and very active (2%) activities. This is concerning, particularly given that Fitbit was designed to encourage and promote physical activity and healthier lifestyles.
+1.Sedentary activity accounts for the largest proportion of recorded activity time, representing approximately 81% of the total. This indicates that most recorded time was spent in sedentary behaviour.
+
+2.Lightly active activity accounts for approximately 16% of the recorded minutes, while fairly active and very active activities represent approximately 1% and 2%, respectively.
+
+3.The relatively small proportions of fairly active and very active minutes suggest limited engagement in higher-intensity physical activities among the recorded observations.
+
+These findings highlight an opportunity for Bellabeat to encourage greater engagement with physical activity through personalised feedback, activity reminders and features that motivate users to incorporate more movement into their daily routines.
+
 
 ## 6-Act
 
